@@ -1,0 +1,1 @@
+implement the observed andd expected trans matrices, and combine them into LLM. 
